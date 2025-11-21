@@ -1,0 +1,149 @@
+#: locale=en
+
+## Action
+
+### URL
+LinkBehaviour_C7B6AFA0_D719_167A_41DF_0765A01A3567.source = http://www.facebook.com/loremipsum
+LinkBehaviour_C7B68FA0_D719_167A_41E7_AB553B1726BF.source = http://www.loremipsum.com
+LinkBehaviour_C7B6EFA0_D719_167A_41EA_4B368D360593.source = http://www.loremipsum.com
+LinkBehaviour_C7B6DFA0_D719_167A_41E2_9AFB24763F41.source = http://www.twitter.com/loremipsum
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_E624439C_F1B2_82AC_41B3_ADDA96604561.text = MONVALLE
+HotspotPanoramaOverlayTextImage_E853EC4C_F1B6_8593_41EB_48222F01E6F2.text = SHOW UNIT
+HotspotPanoramaOverlayTextImage_D5B9AE34_F5F1_9DDA_41E5_D4DF7C0D3ABC.text = Virtual Tour
+
+### Tooltip
+HotspotPanoramaOverlayArea_C5498EB0_F251_9ADA_41D4_90F7367521A5.toolTip = Keluar Kamar
+HotspotPanoramaOverlayArea_EC70E152_F650_865E_41D4_96EEE4BC7A91.toolTip = Lantai 2
+HotspotPanoramaOverlayArea_FC9E840A_EA34_AD15_41D9_710446799EC1.toolTip = Ruang Makan
+
+## Media
+
+### Audio
+audiores_E2E2EC63_FB3B_C483_41E2_ABC4EE6507D7.mp3Url = media/audio_E27518F4_FB3D_CD85_41A4_A5F760A6B398_en.mp3
+
+### Audio Subtitles
+
+### Image
+imlevel_A2A10C7B_9FEC_F119_41E1_056D95C139E6.url = media/panorama_C3533AEB_D929_1FCE_41E9_F902E7105BB5_HS_deg989fz_en.webp
+imlevel_E9359117_F1B6_BFBC_417C_145088F57B37.url = media/panorama_C3533AEB_D929_1FCE_41E9_F902E7105BB5_HS_i11ts24e_en.webp
+imlevel_E8CD2209_F1B6_BD95_41C7_B7D1DDA539D7.url = media/panorama_C3533AEB_D929_1FCE_41E9_F902E7105BB5_HS_l8njy293_en.webp
+
+### Title
+panorama_BDF6F631_9F6C_3129_41D9_E0BD4F154447.label = BALKON DEPAN
+album_C5DF5ACD_D719_FFCA_41E3_5EF1D92A01DA_0.label = BROSUR DEPAN LEBAR 8 DOBEL DPN
+album_AA0F7787_9FE4_5FE9_41DA_692BCA2F5432.label = CONTACT CITRALAND PALEMBANG
+panorama_8E379773_9EE4_3F29_41D6_C748572DABB5.label = CORRIDOR LANTAI 2
+panorama_91C758FC_9EE4_311F_41D9_4886B77731B1.label = DAPUR
+panorama_C3533AEB_D929_1FCE_41E9_F902E7105BB5.label = FASAD MONVALLE
+panorama_8FD8795F_9EEC_F319_41C3_EA8B165CCBFD.label = FOYER LANTAI 2
+video_A45B0C5F_9F2C_5119_41D5_50FD59DFC119.label = HOMETOUR MONVALLE
+album_AA0F7787_9FE4_5FE9_41DA_692BCA2F5432_0.label = INFORMASI
+panorama_888BBE87_9BA6_7129_41B0_7B0AA32C8509.label = INNERCOURT YARD
+panorama_8E618C01_9EE4_70E6_41DD_8B2EAE2B1948.label = KAMAR ANAK 1
+panorama_8E3B3DA0_9EE4_5327_41C8_CDDB5AB941A7.label = KAMAR ANAK 2
+panorama_8EFADBAA_9EEB_F73B_41D1_F0AAA234B58C.label = KAMAR ANAK 2
+panorama_89D4826E_9BA6_11F8_41C5_F86F554BF1E6.label = KAMAR LANTAI 1/ RUANG STUDY
+panorama_8F8C22B5_9EFC_3129_41DD_3362B9A6F097.label = KAMAR MANDI/ POWDER ROOM
+panorama_8F456D2C_9EED_D33F_41D8_2E53E149A5DF.label = KAMAR UTAMA
+panorama_B1A4999D_9F65_D319_4191_69FF29CA3338.label = KM LANTAI 2
+panorama_8E256054_9EFC_516F_41DF_82A9C22A68BE.label = KM. UTAMA
+panorama_8E12E8EA_9EFC_513B_41D3_71CC3649511D.label = LAUNDRY AREA
+video_A611F4D1_9F2F_F169_41DC_1376F376B49B.label = METHA MONVALLE REV
+album_C5DF5ACD_D719_FFCA_41E3_5EF1D92A01DA_5.label = MONVALLE GANA MAJA FIX UPDATE N
+album_C5DF5ACD_D719_FFCA_41E3_5EF1D92A01DA.label = Photo Album BROSUR DEPAN LEBAR 8 DOBEL DPN
+album_A21E8135_9F24_7329_41D8_345BCD8D5921.label = Photo Album WhatsApp Image 2025-11-20 at 11.29.18 (1)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03.label = Photo Album WhatsApp Image 2025-11-20 at 11.34.13 (1)
+panorama_8F7FF50E_9EFC_30FB_41B0_9AB3EB4C4F50.label = RUANG KELUARGA
+panorama_8CF22126_9EFC_532B_41D5_8A1A93FECE38.label = RUANG MAKAN
+panorama_8931FC4E_9BAE_713B_41E1_EA5116C5F7EC.label = RUANG TAMU
+panorama_94523E88_9BAA_1127_41E3_02BF5816FE55.label = RUANG TAMU
+panorama_9052AE78_9EE5_D127_41D2_0C30A0D780C9.label = TAMAN BELAKANG
+panorama_8EE9879B_9EFC_3F19_41E2_BA6C49674ABC.label = TANGGA MENUJU LANTAI 2
+panorama_8EC90A10_9EFF_D0E7_41E2_53A6037CA7A6.label = TANGGA MENUJU LANTAI 2
+panorama_8E7CB497_9EFC_F1E9_41DB_974CA9EAAA0D.label = WALK IN CLOSET
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_2.label = WhatsApp Image 2025-11-20 at 11.29.18
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_0.label = WhatsApp Image 2025-11-20 at 11.29.18 (1)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_1.label = WhatsApp Image 2025-11-20 at 11.29.18 (2)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_3.label = WhatsApp Image 2025-11-20 at 11.29.19
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_7.label = WhatsApp Image 2025-11-20 at 11.29.20
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_4.label = WhatsApp Image 2025-11-20 at 11.29.20 (1)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_5.label = WhatsApp Image 2025-11-20 at 11.29.20 (2)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_6.label = WhatsApp Image 2025-11-20 at 11.29.20 (3)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_8.label = WhatsApp Image 2025-11-20 at 11.29.21
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_9.label = WhatsApp Image 2025-11-20 at 11.29.22
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_10.label = WhatsApp Image 2025-11-20 at 11.29.23
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_11.label = WhatsApp Image 2025-11-20 at 11.29.24
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_13.label = WhatsApp Image 2025-11-20 at 11.29.25
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_12.label = WhatsApp Image 2025-11-20 at 11.29.25 (1)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_15.label = WhatsApp Image 2025-11-20 at 11.29.26
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_14.label = WhatsApp Image 2025-11-20 at 11.29.26 (1)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_17.label = WhatsApp Image 2025-11-20 at 11.29.27
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_16.label = WhatsApp Image 2025-11-20 at 11.29.27 (1)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_20.label = WhatsApp Image 2025-11-20 at 11.29.28
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_18.label = WhatsApp Image 2025-11-20 at 11.29.28 (1)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_19.label = WhatsApp Image 2025-11-20 at 11.29.28 (2)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_23.label = WhatsApp Image 2025-11-20 at 11.29.29
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_21.label = WhatsApp Image 2025-11-20 at 11.29.29 (1)
+album_A21E8135_9F24_7329_41D8_345BCD8D5921_22.label = WhatsApp Image 2025-11-20 at 11.29.29 (2)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_3.label = WhatsApp Image 2025-11-20 at 11.34.13
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_0.label = WhatsApp Image 2025-11-20 at 11.34.13 (1)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_1.label = WhatsApp Image 2025-11-20 at 11.34.13 (2)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_2.label = WhatsApp Image 2025-11-20 at 11.34.13 (3)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_6.label = WhatsApp Image 2025-11-20 at 11.34.15
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_4.label = WhatsApp Image 2025-11-20 at 11.34.15 (1)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_5.label = WhatsApp Image 2025-11-20 at 11.34.15 (2)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_7.label = WhatsApp Image 2025-11-20 at 11.34.16
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_10.label = WhatsApp Image 2025-11-20 at 11.34.17
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_8.label = WhatsApp Image 2025-11-20 at 11.34.17 (1)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_9.label = WhatsApp Image 2025-11-20 at 11.34.17 (2)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_13.label = WhatsApp Image 2025-11-20 at 11.34.18
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_11.label = WhatsApp Image 2025-11-20 at 11.34.18 (1)
+album_A1E70D5D_9F24_F319_41C5_47683BC69F03_12.label = WhatsApp Image 2025-11-20 at 11.34.18 (2)
+
+### Video
+videolevel_EC156A6C_A11C_313F_41D6_DF4F6EA26E16.url = media/video_A45B0C5F_9F2C_5119_41D5_50FD59DFC119_en.mp4
+videolevel_EC156A6C_A11C_313F_41D6_DF4F6EA26E16.posterURL = media/video_A45B0C5F_9F2C_5119_41D5_50FD59DFC119_poster_en.jpg
+videolevel_EC1A3AC3_A11C_3169_41CB_7025394AB0C9.url = media/video_A611F4D1_9F2F_F169_41DC_1376F376B49B_en.mp4
+videolevel_EC1A3AC3_A11C_3169_41CB_7025394AB0C9.posterURL = media/video_A611F4D1_9F2F_F169_41DC_1376F376B49B_poster_en.jpg
+
+### Video Subtitles
+
+## Skin
+
+### Button
+Button_6B3517BB_64A6_3EE4_41D7_49868CE9F7A9_mobile.label = CONTACT
+Button_6B3517BB_64A6_3EE4_41D7_49868CE9F7A9.label = CONTACT
+Button_7DE3659A_6911_E2E0_41C3_93316288CBE4.label = CONTACT US
+Button_6B3DCC00_647A_DF9A_41D5_DC120403F72A_mobile.label = EXPLORE
+Button_6B3DCC00_647A_DF9A_41D5_DC120403F72A.label = EXPLORE
+Button_727E644B_7DD2_675A_41A5_E1B24D4186E2.label = GO TO BUY 
+Button_750C11A1_648F_A89A_41C9_2E58278A81A6_mobile.label = INFORMATION
+Button_748008CC_648F_B8AA_41C2_97E5C5DE0CD2_mobile.label = PHOTOALBUM
+Button_748008CC_648F_B8AA_41C2_97E5C5DE0CD2.label = PHOTOALBUM
+
+### Image
+Image_6924E557_649A_33AC_41BA_A1E22386BC22.url = skin/Image_6924E557_649A_33AC_41BA_A1E22386BC22_en.png
+Image_6924E557_649A_33AC_41BA_A1E22386BC22_mobile.url = skin/Image_6924E557_649A_33AC_41BA_A1E22386BC22_mobile_en.png
+Image_727DA44B_7DD2_675A_4187_461ECAA80913.url = skin/Image_727DA44B_7DD2_675A_4187_461ECAA80913_en.jpg
+Image_7DE3B59A_6911_E2E0_41D3_E1AF7DF208C7.url = skin/Image_7DE3B59A_6911_E2E0_41D3_E1AF7DF208C7_en.jpg
+Image_AEAE5596_9FEC_73EB_41C0_F122D54DDA03.url = skin/Image_AEAE5596_9FEC_73EB_41C0_F122D54DDA03_en.png
+Image_C37558C0_D917_1A3A_41DA_C72EB7CDC870.url = skin/Image_C37558C0_D917_1A3A_41DA_C72EB7CDC870_en.png
+Image_CF0BD060_D739_0AFA_41E4_F785AF1E0C70.url = skin/Image_CF0BD060_D739_0AFA_41E4_F785AF1E0C70_en.png
+Image_E9465513_FADD_4483_41B4_8D982EFBC164.url = skin/Image_E9465513_FADD_4483_41B4_8D982EFBC164_en.png
+Image_E9CC9945_FADB_CC87_41EC_0E4AA9A3091F.url = skin/Image_E9CC9945_FADB_CC87_41EC_0E4AA9A3091F_en.png
+Image_EFB5C474_FAD5_4485_41E4_A8143F9B43A2.url = skin/Image_EFB5C474_FAD5_4485_41E4_A8143F9B43A2_en.png
+
+### Multiline Text
+HTMLText_727E544B_7DD2_675A_41D7_B13EDAF14E19.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.555555555555555vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.56vmin;font-family:'Exo';"><B><I>MARKETING GALLERY</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.555555555555555vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#048be1;font-size:5.56vmin;font-family:'Arial Black', Gadget, sans-serif;"><B><I>CITRALAND PALEMBANG</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:5.56vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.5vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.722222222222222vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.72vmin;font-family:'Roboto Black';">Jl. Mayjen Yusuf Singedekane, Kel. Keramasan Kec. Kertapati, Palembang, Keramasan, Kec. Kertapati, Kota Palembang, Sumatera Selatan 30259</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:4.72vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:14.5vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.722222222222222vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.72vmin;font-family:'Segoe UI Semibold';">TEL | +62 711 620 888</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.722222222222222vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.72vmin;font-family:'Segoe UI Semibold';">PHONE | 0888 0807 6888</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.722222222222222vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.72vmin;font-family:'Segoe UI Semibold';">IG | CITRALANDPALEMBANG</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.722222222222222vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.72vmin;font-family:'Segoe UI Semibold';">WEB | CITRALANDPALEMBANG.COM</SPAN></SPAN></DIV></div>
+HTMLText_7DE3759A_6911_E2E0_41A7_C2659986BA1F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:1.6283524904214557vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.63vw;font-family:'Exo';"><B><I>MARKETING GALLERY</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.149425287356322vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#048be1;font-size:1.15vw;font-family:'Arial Black', Gadget, sans-serif;"><B><I>CITRALAND PALEMBANG</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.21vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:5vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.2452107279693485vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.25vw;font-family:'Roboto Black';">Jl. Mayjen Yusuf Singedekane, Kel. Keramasan Kec. Kertapati, Palembang, Keramasan, Kec. Kertapati, Kota Palembang, Sumatera Selatan 30259</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.97vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:5vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:0.97vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.97vw;font-family:'Segoe UI Semibold';">TEL | +62 711 620 888</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:0.97vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.97vw;font-family:'Segoe UI Semibold';">PHONE | 0888 0807 6888</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:0.97vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.97vw;font-family:'Segoe UI Semibold';">IG | CITRALANDPALEMBANG</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:0.97vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.97vw;font-family:'Segoe UI Semibold';">WEB | CITRALANDPALEMBANG.COM</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = MONVALLE (Duplicated)
